@@ -4,6 +4,9 @@
 
 Three independent skills for Codex. Compare tire quotes from WhatsApp, check online prices in Brazil or organize your chats. The skill instructions and HTML reports are in Brazilian Portuguese.
 
+> [!IMPORTANT]
+> **Before you start** — In most cases, keep your browser open and sign in to the sites you need using the browser profile Codex can control. To review chats or tire quotes, keep WhatsApp Web signed in to the right account in Chrome. Many stores show public prices, but some require you to sign in to check shipping costs or see discounts.
+
 ## Install a skill
 
 Pick a skill below. Copy its **installation line into a Codex chat** and send it. Once installation finishes, try the example prompt in a new message. If the skill does not appear, restart Codex. Each folder contains everything that skill ships with. You can install any one of them on its own.

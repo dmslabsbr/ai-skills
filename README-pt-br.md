@@ -4,6 +4,9 @@
 
 Três skills independentes para o Codex. Compare orçamentos de pneus recebidos pelo WhatsApp, consulte preços em lojas brasileiras ou organize suas conversas. As instruções das skills e os relatórios HTML estão em português do Brasil.
 
+> [!IMPORTANT]
+> **Antes de usar** — Na maioria dos casos, deixe o navegador aberto e faça login nas páginas necessárias no perfil que o Codex pode controlar. Para consultar conversas ou orçamentos de pneus, deixe o WhatsApp Web conectado no Chrome à conta desejada. Muitas lojas permitem consultar preços sem login, mas algumas exigem que você entre na conta para calcular o frete ou ver descontos.
+
 ## Como instalar uma skill
 
 Escolha uma das opções abaixo. Copie a **linha de instalação para o chat do Codex** e envie. Quando a instalação terminar, experimente o exemplo de uso em uma nova mensagem. Se a skill não aparecer, reinicie o Codex. Cada pasta contém os arquivos da respectiva skill. Você pode instalar só a que quiser.
