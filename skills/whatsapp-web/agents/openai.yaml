@@ -1,0 +1,4 @@
+interface:
+  display_name: "WhatsApp Web"
+  short_description: "Liste, resuma ou apague texto e fotos no WhatsApp Web"
+  default_prompt: "Use $whatsapp-web para listar as conversas, incluindo as arquivadas, com mensagens não lidas e etiquetas."

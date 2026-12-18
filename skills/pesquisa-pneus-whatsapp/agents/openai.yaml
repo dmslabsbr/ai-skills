@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pesquisa de pneus pelo WhatsApp"
+  short_description: "Compare pneus, estoque e serviços pelo WhatsApp"
+  default_prompt: "Use $pesquisa-pneus-whatsapp para comparar as cotações de pneus dos últimos cinco dias no meu WhatsApp Business e calcular o custo com instalação."
